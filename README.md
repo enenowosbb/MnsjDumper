@@ -9,7 +9,7 @@
 你需要获得
 
 - DLL：自己编译一个或者下载编译好的
-- 任何DLL注入器除了ProcessHacker和Extreme Injector 3，笔者建议使用System Informer
+- 任何DLL注入器除了ProcessHacker和Extreme Injector 3，因为迷你世界老牧师了，这两款注入器会封号，笔者建议使用System Informer，亲测不会封号。
 
 下载迷你世界搓玻璃互通版本在WeGame烧逼游戏平台
 
